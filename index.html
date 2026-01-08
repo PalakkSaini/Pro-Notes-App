@@ -222,7 +222,6 @@
     </div>
 
     <script>
-        /* ⭐ PREMIUM NETWORK BACKGROUND (mouse interactive) */
         const c = document.getElementById("bg"), ctx = c.getContext("2d");
         let w, h; function size() { w = innerWidth; h = innerHeight; c.width = w; c.height = h } size(); onresize = size;
 
@@ -245,7 +244,6 @@
             ctx.fillStyle = "rgba(2,6,23,.45)";
             ctx.fillRect(0, 0, w, h);
 
-            // draw + move stars
             stars.forEach(s => {
                 s.x += s.vx; s.y += s.vy;
                 if (s.x < 0 || s.x > w) s.vx *= -1;
@@ -286,7 +284,6 @@
         }
         loop();
 
-        /* Notes logic (unchanged) */
         const notesDiv = document.getElementById("notes");
         const search = document.getElementById("search");
         const title = document.getElementById("title");
